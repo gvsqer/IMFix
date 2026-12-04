@@ -1,0 +1,12 @@
+/.gradle/
+/build/
+/out/
+/.idea/
+*.iml
+*.jar
+*.log
+*.zip
+/paper-runtime/
+/test-server/
+/test-client/
+/node_modules/

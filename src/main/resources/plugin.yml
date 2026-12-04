@@ -1,0 +1,16 @@
+name: IMFix
+version: '1.3.0'
+main: dev.imfix.IMFix
+api-version: '26.3'
+description: Drops invalid movement and prevents packet-related kicks on Paper 26.3.
+commands:
+  imfix:
+    description: Manage IMFix
+    permission: imfix.admin
+permissions:
+  imfix.admin:
+    default: op
+
+
+
+folia-supported: true

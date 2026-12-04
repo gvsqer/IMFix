@@ -1,0 +1,11 @@
+plugins { id 'java' }
+group = 'dev.imfix'
+version = '1.3.0'
+java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+def paperRoot = providers.gradleProperty('paperRoot').getOrElse('paper-runtime')
+dependencies {
+    compileOnly files("${paperRoot}/versions/26.3/paper-26.3.jar")
+    compileOnly fileTree(dir: "${paperRoot}/libraries", include: '**/*.jar')
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+jar { archiveFileName = 'IMFix-26.3.jar' }

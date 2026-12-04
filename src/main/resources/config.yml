@@ -1,0 +1,10 @@
+settings:
+  enabled: true
+  prevent-invalid-packet-kicks: true
+  allow-multiple-position-packets: true
+  debug: false
+  log-blocked-packets: true
+  worlds:
+    - world
+    - world_nether
+    - world_the_end
